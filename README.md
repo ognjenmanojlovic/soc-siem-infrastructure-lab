@@ -1,5 +1,9 @@
 # SOC & SIEM Infrastructure Lab
 
+<p align="center">
+  <img src="./img/SOC-SIEM-LAB.png" alt="SOC SIEM Infrastructure Lab" width="100%">
+</p>
+
 > A practical Blue Team / SOC infrastructure lab built using Wazuh SIEM, File Integrity Monitoring (FIM), Fail2Ban, and a Cowrie SSH Honeypot to simulate realistic threat hunting, attack detection, and incident response workflows.
 
 ---
